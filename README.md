@@ -13,7 +13,6 @@
 
 - `regulation.bin` 按 regulation 1.17.3 制作，游戏更新后需要重新生成。
 - 会替换 `mod` 文件夹里已有的 `c0000.hks`、`c0000.anibnd.dcx`、`c0000.behbnd.dcx`、`c0000_a6x.anibnd.dcx`、`regulation.bin`，和其它改这些文件的 mod 不能直接共存。
-- 请勿联机使用。
 
 ## 招式表
 
