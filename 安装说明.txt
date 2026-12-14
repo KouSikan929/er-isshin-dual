@@ -19,4 +19,4 @@ R1 五连段；R2 点按 龙闪（两发真空斩） / 长枪踏地；R2 按住 
 L1 按住防御，点按弹刀；防御后 R2 原地枪横扫
 L2 伏身横扫：不耗专注值，出招时减伤 90%，刀砍中回复 30% 最大生命
 
-动作来自 Nexus Mods 上的 Sword Saint Isshin Rework (5143) 和 Mod Folder (5016)，公开发布前请先取得原作者许可。
+动作来自 Nexus Mods 上的 Sword Saint Isshin Rework (5143) 和 Mod Folder (5016)，动画版权归原作者。
